@@ -5,3 +5,5 @@ python -m venv venv
 если ошибка ввести Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass потом активировать  
 ## скачать библиотеку  
 pip install python-telegram-bot --upgrade  
+## скачать все файлы
+pip install -r requirements.txt
