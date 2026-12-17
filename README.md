@@ -10,4 +10,6 @@ pip install -r requirements.txt
 ## посмотреть все файлы  
 python -m  pip freeze  
 ## загрузить все библиотеки в файл  
-python -m pip freeze > requirements.txt
+python -m pip freeze > requirements.txt 
+## показывает нужный интерпритатор
+python -c "import sys; print(sys.executable)"
