@@ -6,4 +6,8 @@ python -m venv venv
 ## скачать библиотеку  
 pip install python-telegram-bot --upgrade  
 ## скачать все файлы
-pip install -r requirements.txt
+pip install -r requirements.txt  
+## посмотреть все файлы  
+python -m  pip freeze  
+## загрузить все библиотеки в файл  
+python -m pip freeze > requirements.txt
